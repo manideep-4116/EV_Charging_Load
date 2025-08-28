@@ -1,0 +1,2 @@
+model,features,MAE,RMSE
+Lag-24 LinearRegression,previous 24 hour loads,2.8193407608642866,3.5368750643546263
